@@ -23,9 +23,6 @@
 ## Índice de contenidos
 
 1. [Planteamiento](#planteamiento)
-   - [El metamedio ordenador y su evolución](#el-metamedio-ordenador-y-su-evolución)
-   - [De la remediación a la hibridación](#de-la-remediación-a-la-hibridación)
-   - [Hibridación y remezclabilidad profunda](#hibridación-y-remezclabilidad-profunda)
 
 2. [Redescubriendo la hibridación: Caso 1](#redescubriendo-la-hibridación-caso-1)
    - [Immortality: cuando el montaje cinematográfico se convierte en videojuego](#immortality-cuando-el-montaje-cinematográfico-se-convierte-en-videojuego)
@@ -51,17 +48,15 @@
 
 ## Planteamiento
 
-### El metamedio ordenador y su evolución
-
-### De la remediación a la hibridación
-
-### Hibridación y remezclabilidad profunda
+<!-- Planteamiento: 150-200 palabras. Integrar en tres párrafos el metamedio y su evolución, la distinción entre multimedia e hibridación y la motivación de los dos casos. -->
 
 [↑ Volver al índice](#índice-de-contenidos)
 
 ---
 
 ## Redescubriendo la hibridación: Caso 1
+
+<!-- Extensión orientativa del caso completo: 500 palabras. -->
 
 ### Immortality: cuando el montaje cinematográfico se convierte en videojuego
 
@@ -79,6 +74,8 @@
 
 ## Redescubriendo la hibridación: Caso 2
 
+<!-- Extensión orientativa del caso completo: 500 palabras. -->
+
 ### Moises AI: de la escucha musical a la interpretación interactiva
 
 <!-- Pendiente de incorporar recursos gráficos -->
@@ -94,6 +91,8 @@
 ---
 
 ## Reflexión final
+
+<!-- Reflexión comparativa y crítica: 100-150 palabras. -->
 
 [↑ Volver al índice](#índice-de-contenidos)
 
@@ -111,7 +110,9 @@
 
 ### Recursos gráficos
 
-<!-- Pendiente de crear el registro de recursos gráficos -->
+- Google. (2026). *Gemini* [Herramienta de inteligencia artificial generativa]. https://gemini.google.com/
+
+La procedencia y el proceso de generación de las imágenes se documentan en el [registro de recursos gráficos](./img/README.md).
 
 [↑ Volver al índice](#índice-de-contenidos)
 
@@ -124,13 +125,6 @@
 [↑ Volver al índice](#índice-de-contenidos)
 
 ---
-
-### Recursos gráficos
-
-- Google. (2026). *Gemini* [Herramienta de inteligencia artificial generativa]. https://gemini.google.com/
-
-La procedencia y el proceso de generación de las imágenes se documentan en el [registro de recursos gráficos](./img/README.md).
-
 
 ## Licencia
 
