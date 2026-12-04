@@ -14,7 +14,7 @@
 **Titulación:** Grado en Multimedia
 
 
-![Ilustración conceptual de la hibridación entre el montaje cinematográfico y la manipulación musical mediante software](./img/portada.webp)
+![Ilustración conceptual de la hibridación entre el montaje cinematográfico y la manipulación musical mediante software](./img/portada.jpg)
 
 *Figura 1. Del montaje a la mezcla. Representación conceptual de los casos de hibridación Immortality y Moises AI. Imagen generada mediante Gemini (Google, 2026). [Consultar proceso de generación](./img/README.md#figura-1--portada).*
 
