@@ -5,7 +5,7 @@ Recurso de aprendizaje de Cultura Digital
 
 *Immortality y Moises AI desde la perspectiva de Lev Manovich.*
 
-**Autor:** Nombre y apellidos
+**Autor:** Sebastián López Giner
 
 **Fecha:** Diciembre de 2026
 
