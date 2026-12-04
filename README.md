@@ -13,7 +13,10 @@
 
 **Titulación:** Grado en Multimedia
 
-<!-- Pendiente de incorporar la imagen de portada -->
+
+![Ilustración conceptual de la hibridación entre el montaje cinematográfico y la manipulación musical mediante software](./img/portada.webp)
+
+*Figura 1. Del montaje a la mezcla. Representación conceptual de los casos de hibridación Immortality y Moises AI. Imagen generada mediante Gemini (Google, 2026). [Consultar proceso de generación](./img/README.md#figura-1--portada).*
 
 ---
 
@@ -121,6 +124,13 @@
 [↑ Volver al índice](#índice-de-contenidos)
 
 ---
+
+### Recursos gráficos
+
+- Google. (2026). *Gemini* [Herramienta de inteligencia artificial generativa]. https://gemini.google.com/
+
+La procedencia y el proceso de generación de las imágenes se documentan en el [registro de recursos gráficos](./img/README.md).
+
 
 ## Licencia
 
