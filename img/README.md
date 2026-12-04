@@ -1,1 +1,72 @@
-# Registro de recursos gráficos.
+Este documento recoge la procedencia, autoría, condiciones de uso y procesos de generación de los recursos gráficos utilizados en la PEC3 de Cultura Digital.
+
+---
+
+## Figura 1 — Portada
+
+![Del montaje a la mezcla](./portada.jpg)
+
+### Ficha técnica
+
+| Campo | Información |
+| --- | --- |
+| Título | Del montaje a la mezcla |
+| Archivo | portada.webp |
+| Tipo de recurso | Ilustración conceptual generada mediante IA |
+| Herramienta | Gemini |
+| Desarrollador | Google |
+| Modelo | Pendiente de identificar |
+| Fecha de generación | 4 de diciembre de 2026 |
+| Formato | jpg |
+| Proporción | 16:9 |
+| Finalidad | Ilustración de portada del ensayo académico |
+
+### Conceptualización
+
+La imagen representa visualmente los dos casos de hibridación estudiados: Immortality y Moises AI.
+
+La composición integra elementos del cine analógico, el montaje audiovisual, la producción musical digital y la interpretación instrumental, situando al usuario en el centro de la experiencia.
+
+### Proceso de generación
+
+La imagen se ha generado mediante Gemini a partir de un prompt desarrollado con el apoyo de ChatGPT, siguiendo las directrices conceptuales y visuales del proyecto.
+
+### Prompt utilizado
+
+Genera una ilustración conceptual de estilo editorial y cinematográfico para la portada de un ensayo universitario sobre la hibridación de medios digitales según la teoría de Lev Manovich, titulado «Del montaje a la mezcla: nuevas formas de interacción en la cultura digital».
+La imagen debe integrar dos casos de estudio:
+- Immortality (2022), de Sam Barlow: representa su universo mediante tiras de película de 35 mm, fotogramas de cine de diferentes épocas, una antigua máquina de montaje cinematográfico Moviola y elementos de una interfaz de edición audiovisual. Transmite una sensación de misterio, investigación y narrativa fragmentada.
+- Moises AI: representa la manipulación de grabaciones musicales mediante pistas de audio independientes, ondas sonoras de diferentes colores, controles de mezcla y elementos asociados a la interpretación musical, especialmente una batería acústica.
+La composición debe mostrar una transformación progresiva y orgánica de los fotogramas cinematográficos en ondas sonoras y pistas musicales digitales. Ambos universos deben fusionarse de manera natural, compartiendo elementos visuales y estructuras, sin una separación evidente entre ellos.
+El concepto central es la hibridación entendida como la integración de técnicas procedentes de distintos medios mediante el software, dando lugar a nuevas experiencias de representación e interacción.
+Dirección artística:
+- Estética cinematográfica, editorial y conceptual.
+- Contraste entre las texturas analógicas del cine y la precisión de las interfaces digitales.
+- Tonos cálidos, ámbar y sepia propios del celuloide, combinados con azules, violetas y cian de las interfaces musicales.
+- Fondo oscuro, iluminación dramática y profundidad visual.
+- Composición equilibrada, sofisticada y con una jerarquía visual clara.
+- Alto nivel de detalle, evitando la saturación de elementos.
+- Acabado profesional propio de una publicación sobre cultura digital y nuevos medios.
+Requisitos técnicos:
+- Formato horizontal panorámico 16:9.
+- Alta resolución.
+- Sin títulos, textos, letras ni logotipos comerciales.
+- Sin marcos ni bordes.
+- No presentar las interfaces ficticias como capturas reales de los productos.
+El resultado debe transmitir visualmente cómo el software permite que las técnicas de distintos medios trasciendan sus funciones originales y se fusionen en una nueva experiencia híbrida. Evita la estética genérica de inteligencia artificial, los robots, los cerebros digitales y los elementos futuristas innecesarios.
+  Refinado de imagen
+  -necesito que la iamgen referente a la cinematografía sea sobre la edicion de video y un videojuego,
+  -a esa imagen añadele en el centro  de la pantalla un chico de espaldas con cascos, debe estar sentado en un silla gamer
+  -quiero que la persona no este sentado a la izquierda, quiero que este en el centro
+
+### Enlace al proceso de generación
+
+https://share.gemini.google/eQCgRY1qin0W
+
+### Referencia
+
+Google. (2026). *Gemini* [Herramienta de inteligencia artificial generativa]. https://gemini.google.com/
+
+---
+
+[Volver al ensayo principal](../README.md)
