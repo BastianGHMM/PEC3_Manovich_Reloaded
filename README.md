@@ -1,5 +1,5 @@
 **PEC3: Visionando el futuro con las gafas de Manovich**  
-Recurso de aprendizaje de Cultura Digital
+
 
 # Del montaje a la mezcla: nuevas formas de interacción en la cultura digital
 
