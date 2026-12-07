@@ -120,7 +120,7 @@ He elegido este caso porque comparto esa misma necesidad como baterista y porque
 
 ![Imagen de presentación de Moises AI](./img/portadaCaso2.png)
 
-*Figura 4. Presentación de Moises AI. [Consultar registro de recursos gráficos](./img/README.md#figura-4--portada-de-moises-ai).*
+*Figura 4. Presentación de Moises AI. Fuente: Moises (s. f.-c).*
 
 ### Medios y técnicas musicales
 
@@ -136,7 +136,7 @@ Estas funcionalidades pueden utilizarse conjuntamente, adaptando una misma graba
 
 ![Interfaz de Moises AI con herramientas de reproducción y producción musical](./img/moisesAI.png)
 
-*Figura 5. Interfaz de Moises AI. Integración de herramientas de reproducción, mezcla y práctica instrumental. [Consultar registro de recursos gráficos](./img/README.md#figura-5--interfaz-de-moises-ai).*
+*Figura 4. Presentación de Moises AI. Fuente: Moises (s. f.-d).*
 
 ### La grabación musical como medio manipulable
 
