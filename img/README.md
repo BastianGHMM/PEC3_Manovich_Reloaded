@@ -73,13 +73,13 @@ Google. (2026). *Gemini* [Herramienta de inteligencia artificial generativa]. ht
 
 ## Figura 2 — Portada de Immortality
 
-![Portada de Immortality](./immortality/portada.jpg)
+![Portada de Immortality](./portadaCaso1.jpg)
 
 ### Ficha técnica
 
 | Campo | Información |
 | --- | --- |
-| Archivo | immortality/portada.jpg |
+| Archivo | portadaCaso1.jpg |
 | Tipo de recurso | Imagen promocional del videojuego |
 | Procedencia | Eurogamer España |
 | Autoría original | Pendiente de verificar |
@@ -97,13 +97,13 @@ Referencia provisional: autoría, fecha de publicación y crédito original pend
 
 ## Figura 3 — Interfaz de Immortality
 
-![Interfaz de Immortality](./immortality/hud.jpg)
+![Interfaz de Immortality](./hud.jpg)
 
 ### Ficha técnica
 
 | Campo | Información |
 | --- | --- |
-| Archivo | immortality/hud.jpg |
+| Archivo | hud.jpg |
 | Tipo de recurso | Captura del videojuego |
 | Crédito de la imagen | Half Mermaid (según NME) |
 | Procedencia | NME |
