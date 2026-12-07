@@ -202,8 +202,8 @@ Desde mi experiencia, esta hibridación contribuye a reducir las barreras técni
 
 - Easby, R. (2024, 24 de enero). ‘Immortality’ creator drops mysterious teasers for two new games. *NME*. https://www.nme.com/news/immortality-creator-drops-mysterious-teasers-for-two-new-games-3576227
 - Eurogamer España. (s. f.). *Sam Barlow confirma que habrá una versión para PS5 de Immortality*. https://www.eurogamer.es/sam-barlow-confirma-que-habra-una-version-para-ps5-de-immortality
-- Moises. (s. f.-a). [Imagen promocional de Moises AI]. https://moises.ai/
-- Moises. (s. f.-b). [Imagen de la interfaz de Moises AI]. https://moises.ai/
+- Moises. (s. f.-c). [Imagen promocional de Moises AI]. https://moises.ai/
+- Moises. (s. f.-d). [Imagen de la interfaz de Moises AI]. https://moises.ai/
 
 La procedencia y el proceso de generación de las imágenes se documentan en el [registro de recursos gráficos](./img/README.md).
 
