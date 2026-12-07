@@ -213,9 +213,8 @@ La procedencia y el proceso de generación de las imágenes se documentan en el 
 
 ## Uso de inteligencia artificial
 
-Se ha utilizado ChatGPT como apoyo para la selección de casos, búsqueda de fuentes, estructuración del repositorio y organización y revisión de las aportaciones personales al ensayo, incluida la elaboración de una versión de trabajo a partir de ellas. La portada general se ha generado mediante Gemini a partir de un prompt preparado con apoyo de ChatGPT.
+Se ha utilizado ChatGPT como apoyo para la búsqueda de fuentes, estructuración del repositorio y organización y revisión de las aportaciones personales al ensayo. La portada general se ha generado mediante Gemini a partir de un prompt preparado con apoyo de ChatGPT.
 
-<!-- Completar la declaración final y revisar las citas antes de publicar. -->
 
 [↑ Volver al índice](#índice-de-contenidos)
 
@@ -225,11 +224,23 @@ Se ha utilizado ChatGPT como apoyo para la selección de casos, búsqueda de fue
 
 [![Licencia Creative Commons CC BY-SA 4.0](https://licensebuttons.net/l/by-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
-El contenido original de este trabajo se distribuye bajo la licencia [Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
+Los contenidos originales de autoría propia de este trabajo se distribuyen bajo la licencia [Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
 
-Esta licencia permite compartir y adaptar el contenido, siempre que se reconozca su autoría y las adaptaciones se distribuyan bajo la misma licencia o una compatible.
+Esta licencia permite compartir y adaptar dichos contenidos, siempre que se reconozca su autoría y las adaptaciones se distribuyan bajo la misma licencia o una compatible.
 
-Las imágenes y los materiales de terceros conservan sus correspondientes derechos de autor y condiciones de licencia.
+### Exclusiones de la licencia
+
+Las imágenes, capturas de pantalla, materiales promocionales, marcas comerciales y demás recursos de terceros quedan expresamente excluidos de la licencia Creative Commons de este trabajo.
+
+Estos materiales conservan sus correspondientes derechos de propiedad intelectual y condiciones de uso.
+
+Su incorporación responde a la finalidad académica, documental y de análisis crítico del ensayo. Su inclusión no implica la concesión de derechos de reproducción, distribución o modificación a terceros.
+
+La procedencia y atribución de estos materiales se documentan en el [registro de recursos gráficos](./img/README.md).
+
+El texto legal completo de la licencia se encuentra en el archivo [LICENSE.txt](./LICENSE.txt).
+
+[↑ Volver al índice](#índice-de-contenidos)
 
 El texto legal completo se encuentra en el archivo [LICENSE.txt](./LICENSE.txt).
 
