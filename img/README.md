@@ -110,11 +110,70 @@ Google. (2026). *Gemini* [Herramienta de inteligencia artificial generativa]. ht
 | Derechos | Material de terceros; condiciones de reproducción pendientes de verificar |
 | Finalidad | Análisis de la interfaz híbrida del videojuego |
 
+
+
 ### Referencia
 
 Easby, R. (2024, 24 de enero). ‘Immortality’ creator drops mysterious teasers for two new games. *NME*. https://www.nme.com/news/immortality-creator-drops-mysterious-teasers-for-two-new-games-3576227
 
 ---
+
+## Figura 4 — Portada de Moises AI
+
+![Portada de Moises AI](./moises/portadaCaso2.png)
+
+### Ficha técnica
+
+| Campo | Información |
+| --- | --- |
+| Título | Moises AI |
+| Archivo | moises/portadaCaso2.png |
+| Tipo de recurso | Imagen promocional de la aplicación |
+| Procedencia | Web oficial de Moises AI |
+| Autoría | Moises AI (atribución provisional) |
+| Formato | PNG |
+| Derechos | Material gráfico de terceros |
+| Finalidad | Presentación del segundo caso de estudio |
+
+### Contextualización
+
+La imagen presenta la aplicación Moises AI como herramienta de manipulación, aprendizaje e interpretación musical mediante inteligencia artificial.
+
+### Referencia
+
+Moises. (s. f.). [Imagen promocional de Moises AI]. https://moises.ai/
+
+---
+
+## Figura 5 — Interfaz de Moises AI
+
+![Interfaz de Moises AI](./moises/moisesAI.png)
+
+### Ficha técnica
+
+| Campo | Información |
+| --- | --- |
+| Título | Interfaz de Moises AI |
+| Archivo | moises/moisesAI.png |
+| Tipo de recurso | Imagen de la interfaz de la aplicación |
+| Procedencia | Web oficial de Moises AI |
+| Autoría | Moises AI (atribución provisional) |
+| Formato | PNG |
+| Derechos | Material gráfico de terceros |
+| Finalidad | Análisis de la hibridación de interfaces y técnicas musicales |
+
+### Contextualización
+
+La imagen se utiliza como recurso visual para analizar la integración de técnicas propias de la reproducción, la producción y el aprendizaje musical en una misma interfaz.
+
+Su incorporación al ensayo permite ilustrar la hibridación de interfaces analizada desde la perspectiva de Lev Manovich.
+
+### Referencia
+
+Moises. (s. f.). [Imagen de la interfaz de Moises AI]. https://moises.ai/
+
+---
+
 
 Las imágenes de terceros conservan sus derechos y condiciones de uso originales. No quedan incluidas automáticamente en la licencia CC BY-SA 4.0 del ensayo.
 
