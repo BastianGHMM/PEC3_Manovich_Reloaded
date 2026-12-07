@@ -1,3 +1,5 @@
+# Registro de recursos gráficos
+
 Este documento recoge la procedencia, autoría, condiciones de uso y procesos de generación de los recursos gráficos utilizados en la PEC3 de Cultura Digital.
 
 ---
@@ -11,13 +13,13 @@ Este documento recoge la procedencia, autoría, condiciones de uso y procesos de
 | Campo | Información |
 | --- | --- |
 | Título | Del montaje a la mezcla |
-| Archivo | portada.webp |
+| Archivo | portada.jpg |
 | Tipo de recurso | Ilustración conceptual generada mediante IA |
 | Herramienta | Gemini |
 | Desarrollador | Google |
 | Modelo | Pendiente de identificar |
 | Fecha de generación | 4 de diciembre de 2026 |
-| Formato | jpg |
+| Formato | JPEG |
 | Proporción | 16:9 |
 | Finalidad | Ilustración de portada del ensayo académico |
 
@@ -66,6 +68,57 @@ https://share.gemini.google/eQCgRY1qin0W
 ### Referencia
 
 Google. (2026). *Gemini* [Herramienta de inteligencia artificial generativa]. https://gemini.google.com/
+
+---
+
+## Figura 2 — Portada de Immortality
+
+![Portada de Immortality](./immortality/portada.jpg)
+
+### Ficha técnica
+
+| Campo | Información |
+| --- | --- |
+| Archivo | immortality/portada.jpg |
+| Tipo de recurso | Imagen promocional del videojuego |
+| Procedencia | Eurogamer España |
+| Autoría original | Pendiente de verificar |
+| Formato | JPEG |
+| Derechos | Material de terceros; condiciones de reproducción pendientes de verificar |
+| Finalidad | Presentación del primer caso de estudio |
+
+### Fuente
+
+[Eurogamer España — Sam Barlow confirma que habrá una versión para PS5 de Immortality](https://www.eurogamer.es/sam-barlow-confirma-que-habra-una-version-para-ps5-de-immortality).
+
+Referencia provisional: autoría, fecha de publicación y crédito original pendientes de verificar.
+
+---
+
+## Figura 3 — Interfaz de Immortality
+
+![Interfaz de Immortality](./immortality/hud.jpg)
+
+### Ficha técnica
+
+| Campo | Información |
+| --- | --- |
+| Archivo | immortality/hud.jpg |
+| Tipo de recurso | Captura del videojuego |
+| Crédito de la imagen | Half Mermaid (según NME) |
+| Procedencia | NME |
+| Fecha de publicación | 24 de enero de 2024 |
+| Formato | JPEG |
+| Derechos | Material de terceros; condiciones de reproducción pendientes de verificar |
+| Finalidad | Análisis de la interfaz híbrida del videojuego |
+
+### Referencia
+
+Easby, R. (2024, 24 de enero). ‘Immortality’ creator drops mysterious teasers for two new games. *NME*. https://www.nme.com/news/immortality-creator-drops-mysterious-teasers-for-two-new-games-3576227
+
+---
+
+Las imágenes de terceros conservan sus derechos y condiciones de uso originales. No quedan incluidas automáticamente en la licencia CC BY-SA 4.0 del ensayo.
 
 ---
 
