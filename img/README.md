@@ -127,7 +127,7 @@ Easby, R. (2024, 24 de enero). ‘Immortality’ creator drops mysterious teaser
 | Campo | Información |
 | --- | --- |
 | Título | Moises AI |
-| Archivo | moises/portadaCaso2.png |
+| Archivo | portadaCaso2.png |
 | Tipo de recurso | Imagen promocional de la aplicación |
 | Procedencia | Web oficial de Moises AI |
 | Autoría | Moises AI |
@@ -141,7 +141,7 @@ La imagen presenta la aplicación Moises AI como herramienta de manipulación, a
 
 ### Referencia
 
-Moises. (s. f.-c). [Imagen promocional de Moises AI]. https://moises.ai/
+Moises. (s. f.-b). [Imagen promocional de Moises AI]. https://moises.ai/
 
 ---
 
@@ -154,7 +154,7 @@ Moises. (s. f.-c). [Imagen promocional de Moises AI]. https://moises.ai/
 | Campo | Información |
 | --- | --- |
 | Título | Interfaz de Moises AI |
-| Archivo | moises/moisesAI.png |
+| Archivo | moisesAI.png |
 | Tipo de recurso | Imagen de la interfaz de la aplicación |
 | Procedencia | Web oficial de Moises AI |
 | Autoría | Moises AI |
@@ -170,7 +170,7 @@ Su incorporación al ensayo permite ilustrar la hibridación de interfaces anali
 
 ### Referencia
 
-Moises. (s. f.-d). [Imagen de la interfaz de Moises AI]. https://moises.ai/
+Moises. (s. f.-a). [Imagen de la interfaz de Moises AI]. https://moises.ai/
 
 ---
 
