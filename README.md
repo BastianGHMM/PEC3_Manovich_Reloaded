@@ -108,17 +108,59 @@ Esta libertad tiene límites: los fragmentos y las relaciones posibles han sido 
 
 ## Redescubriendo la hibridación: Caso 2
 
-<!-- Extensión orientativa del caso completo: 600-800 palabras. -->
-
 ### Moises AI: de la escucha musical a la interpretación interactiva
 
-<!-- Pendiente de incorporar recursos gráficos -->
+*Moises AI*, lanzada inicialmente en 2019, es una aplicación que integra técnicas propias de la reproducción, la producción y el aprendizaje musical mediante inteligencia artificial. Su origen se encuentra en una necesidad de su cofundador, el baterista Geraldo Ramos, quien explica en una entrevista publicada por Apple (2025):
+
+> “My journey started because I wanted to remove the drum tracks from recorded songs so I could play along.”
+
+Mi andadura comenzó porque quería eliminar las pistas de batería de las canciones grabadas para poder tocar sobre ellas (traducción propia).
+
+He elegido este caso porque comparto esa misma necesidad como baterista y porque considero que la aplicación genera un nuevo espacio de experimentación e interpretación musical.
+
+![Imagen de presentación de Moises AI](./img/portadaCaso2.png)
+
+*Figura 4. Presentación de Moises AI. [Consultar registro de recursos gráficos](./img/README.md#figura-4--portada-de-moises-ai).*
 
 ### Medios y técnicas musicales
 
+A primera vista, Moises presenta una interfaz similar a la de un reproductor musical convencional, con una biblioteca de canciones y controles de reproducción. Sin embargo, al acceder a una canción encontramos herramientas propias de los programas de producción musical, como un mezclador que permite controlar individualmente el volumen de los instrumentos, aislarlos o silenciarlos.
+
+Mediante algoritmos de inteligencia artificial, el software separa una grabación en diferentes pistas instrumentales. Estas pistas son estimaciones de las fuentes sonoras, no necesariamente las pistas originales utilizadas durante la producción de la canción.
+
+Además, la aplicación incorpora técnicas de análisis y transcripción musical, como la detección de acordes, tonalidad, tempo y letras sincronizadas con la reproducción (Moises, s. f.-a).
+
+En mi caso, también utilizo el seguimiento del progreso para establecer objetivos y contabilizar el tiempo dedicado a preparar las canciones.
+
+Estas funcionalidades pueden utilizarse conjuntamente, adaptando una misma grabación a las necesidades de cada músico.
+
+![Interfaz de Moises AI con herramientas de reproducción y producción musical](./img/moisesAI.png)
+
+*Figura 5. Interfaz de Moises AI. Integración de herramientas de reproducción, mezcla y práctica instrumental. [Consultar registro de recursos gráficos](./img/README.md#figura-5--interfaz-de-moises-ai).*
+
 ### La grabación musical como medio manipulable
 
+Manovich (2013, p. 201) sitúa la hibridación en el «encuentro de diversas técnicas que anteriormente pertenecían a medios distintos». Desde esta perspectiva, el interés de Moises no reside únicamente en la separación de instrumentos mediante inteligencia artificial, sino en cómo esta técnica se integra con otras operaciones musicales para transformar la experiencia del usuario.
+
+Podemos identificar una **hibridación de interfaces**, puesto que el reproductor adquiere propiedades de una mesa de mezclas, permitiendo al oyente intervenir sobre el contenido sonoro. A su vez, las técnicas de producción musical se trasladan a un entorno más accesible e inmediato, sin necesidad de disponer del proyecto multipista original ni dominar un programa profesional de edición.
+
+También encontramos una hibridación en las **formas de representación y manipulación de los datos**. Un ejemplo que utilizamos en mi grupo es la adaptación de la tonalidad de las canciones. Al modificarla, el software actualiza los acordes que aparecen sincronizados con la reproducción (Moises, s. f.-b). De esta manera, la transformación del sonido se relaciona directamente con su representación simbólica.
+
+Considero que aquí se manifiesta la **remezclabilidad profunda** descrita por Manovich (2013), ya que no se combinan únicamente contenidos, sino técnicas de reproducción, producción y transcripción musical que trabajan conjuntamente.
+
+Moises no pretende necesariamente sustituir los medios de los que procede. Su interés reside en generar un nuevo contexto de uso donde la experiencia resultante es diferente de la que ofrecen esas herramientas por separado.
+
 ### Una nueva experiencia de aprendizaje musical
+
+Antes de utilizar Moises, preparaba las canciones escuchando las grabaciones originales, consultando partituras y tocando sobre la mezcla completa. La presencia de la batería original condicionaba mi interpretación, acercándola a la del artista y limitando mi propia expresividad.
+
+Ahora puedo eliminar ese instrumento y disponer de un espacio sonoro en el que experimentar con mis propias ideas. Esto me permite preparar versiones de forma asíncrona, sin necesidad de reunirme con el grupo para probar diferentes interpretaciones.
+
+Asimismo, aislar los instrumentos facilita descubrir matices que anteriormente pasaban desapercibidos. Duguay (2026) estudia precisamente las posibilidades de la separación de fuentes sonoras como recurso para facilitar la escucha analítica y la enseñanza musical.
+
+Aunque la separación algorítmica puede afectar a la calidad del sonido, considero que los resultados son suficientemente válidos para el ensayo.
+
+Desde mi experiencia, esta hibridación contribuye a reducir las barreras técnicas de acceso a la experimentación musical. La grabación deja de ser exclusivamente un contenido destinado a la escucha y se convierte en un espacio de creación e interpretación donde el músico adquiere un mayor protagonismo.
 
 [↑ Volver al índice](#índice-de-contenidos)
 
@@ -145,6 +187,14 @@ Esta libertad tiene límites: los fragmentos y las relaciones posibles han sido 
 - King, A. (2021, 24 de junio). [Interview] Sam Barlow talks movie mystery game ‘Immortality’, ‘Inland Empire’ inspiration, and the spiritual successor to his ‘Silent Hill’ game. *Bloody Disgusting*. https://bloody-disgusting.com/video-games/3670996/interview-sam-barlow/
 
 ### Caso 2: Moises AI
+
+- Apple. (2025, 9 de junio). *How Moises splits songs into different parts*. Apple Developer. https://developer.apple.com/articles/moises/
+
+- Duguay, M. (2026). Teaching popular music analysis with source separation. *Journal of Music Theory Pedagogy, 39*(1-2), 59–84. https://doi.org/10.15763/issn.2994-7073.2026.39.59-84
+
+- Moises. (s. f.-a). *Tu primera sesión en Moises: practica cualquier canción*. https://moises.ai/es/essentials/first-session-practice-tool/
+
+- Moises. (s. f.-b). *Ve los acordes, tonalidad y la letra en tiempo real con Moises*. https://moises.ai/es/essentials/chords-keys-lyrics/
 
 ### Recursos gráficos
 
