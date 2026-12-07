@@ -168,7 +168,11 @@ Desde mi experiencia, esta hibridación contribuye a reducir las barreras técni
 
 ## Reflexión final
 
-<!-- Reflexión comparativa y crítica: 100-150 palabras. -->
+El análisis de *Immortality* y *Moises AI* me ha permitido comprender el potencial transformador de la hibridación en la cultura digital. En ambos casos, mi experiencia personal ha trascendido las expectativas que tenía de los medios originales, descubriendo nuevas formas de interacción, exploración y expresión creativa.
+
+Considero que el valor excepcional de la hibridación no reside únicamente en la mejora o ampliación de las herramientas existentes, sino en su capacidad para generar nuevos paradigmas y contextos de uso. Mientras que *Immortality* convierte el montaje cinematográfico en una experiencia de exploración narrativa, *Moises AI* transforma la escucha musical en un espacio de experimentación interpretativa.
+
+Desde la perspectiva de Manovich (2013), la evolución del metamedio ordenador mediante la hibridación abre nuevas posibilidades que trascienden las funciones originales de los medios. En este sentido, su verdadero potencial reside en crear experiencias que anteriormente no eran posibles, otorgando al usuario un mayor protagonismo creativo.
 
 [↑ Volver al índice](#índice-de-contenidos)
 
