@@ -68,7 +68,7 @@ Ambos casos permiten explorar cómo la hibridación de medios otorga al usuario 
 
 He elegido este caso porque considero que va un paso más allá de los videojuegos narrativos y las películas interactivas, situando al jugador en una posición más cercana a la del montador cinematográfico que a la del espectador tradicional. El resultado es una experiencia híbrida entre cine, edición audiovisual y videojuego.
 
-![Portada del videojuego Immortality](./img/immortality/portada.jpg)
+![Portada del videojuego Immortality](./img/portadaCaso1.jpg)
 
 *Figura 2. Portada de Immortality. Fuente: [Eurogamer España](https://www.eurogamer.es/sam-barlow-confirma-que-habra-una-version-para-ps5-de-immortality).*
 
@@ -80,7 +80,7 @@ En una entrevista anterior al lanzamiento, Barlow afirmaba que «Movies are abou
 
 La interfaz prescinde de herramientas como la aplicación de filtros o la edición de audio, pero añade nuevas posibilidades de exploración del material. Su finalidad no es producir una película terminada, sino descubrir relaciones entre los fragmentos cinematográficos.
 
-![Pantalla de Immortality que muestra su interfaz de exploración audiovisual](./img/immortality/hud.jpg)
+![Pantalla de Immortality que muestra su interfaz de exploración audiovisual](./img/hud.jpg)
 
 *Figura 3. Interfaz de Immortality. Imagen acreditada a Half Mermaid en [NME](https://www.nme.com/news/immortality-creator-drops-mysterious-teasers-for-two-new-games-3576227) (Easby, 2024).*
 
