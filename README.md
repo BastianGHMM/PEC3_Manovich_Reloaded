@@ -142,11 +142,11 @@ Estas funcionalidades pueden utilizarse conjuntamente, adaptando una misma graba
 
 Manovich (2013, p. 201) sitúa la hibridación en el «encuentro de diversas técnicas que anteriormente pertenecían a medios distintos». Desde esta perspectiva, el interés de Moises no reside únicamente en la separación de instrumentos mediante inteligencia artificial, sino en cómo esta técnica se integra con otras operaciones musicales para transformar la experiencia del usuario.
 
-Podemos identificar una **hibridación de interfaces**, puesto que el reproductor adquiere propiedades de una mesa de mezclas, permitiendo al oyente intervenir sobre el contenido sonoro. A su vez, las técnicas de producción musical se trasladan a un entorno más accesible e inmediato, sin necesidad de disponer del proyecto multipista original ni dominar un programa profesional de edición.
+Podemos identificar una hibridación de interfaces, puesto que el reproductor adquiere propiedades de una mesa de mezclas, permitiendo al oyente intervenir sobre el contenido sonoro. A su vez, las técnicas de producción musical se trasladan a un entorno más accesible e inmediato, sin necesidad de disponer del proyecto multipista original ni dominar un programa profesional de edición.
 
-También encontramos una hibridación en las **formas de representación y manipulación de los datos**. Un ejemplo que utilizamos en mi grupo es la adaptación de la tonalidad de las canciones. Al modificarla, el software actualiza los acordes que aparecen sincronizados con la reproducción (Moises, s. f.-b). De esta manera, la transformación del sonido se relaciona directamente con su representación simbólica.
+También encontramos una hibridación en las formas de representación y manipulación de los datos. Un ejemplo que utilizamos en mi grupo es la adaptación de la tonalidad de las canciones. Al modificarla, el software actualiza los acordes que aparecen sincronizados con la reproducción (Moises, s. f.-b). De esta manera, la transformación del sonido se relaciona directamente con su representación simbólica.
 
-Considero que aquí se manifiesta la **remezclabilidad profunda** descrita por Manovich (2013), ya que no se combinan únicamente contenidos, sino técnicas de reproducción, producción y transcripción musical que trabajan conjuntamente.
+Considero que aquí se manifiesta la remezclabilidad profunda descrita por Manovich (2013), ya que no se combinan únicamente contenidos, sino técnicas de reproducción, producción y transcripción musical que trabajan conjuntamente.
 
 Moises no pretende necesariamente sustituir los medios de los que procede. Su interés reside en generar un nuevo contexto de uso donde la experiencia resultante es diferente de la que ofrecen esas herramientas por separado.
 
