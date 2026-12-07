@@ -141,7 +141,7 @@ La imagen presenta la aplicación Moises AI como herramienta de manipulación, a
 
 ### Referencia
 
-Moises. (s. f.-a). [Imagen promocional de Moises AI]. https://moises.ai/
+Moises. (s. f.-c). [Imagen promocional de Moises AI]. https://moises.ai/
 
 ---
 
@@ -170,7 +170,7 @@ Su incorporación al ensayo permite ilustrar la hibridación de interfaces anali
 
 ### Referencia
 
-Moises. (s. f.-b). [Imagen de la interfaz de Moises AI]. https://moises.ai/
+Moises. (s. f.-d). [Imagen de la interfaz de Moises AI]. https://moises.ai/
 
 ---
 
