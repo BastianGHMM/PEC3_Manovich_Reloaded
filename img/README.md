@@ -130,7 +130,7 @@ Easby, R. (2024, 24 de enero). ‘Immortality’ creator drops mysterious teaser
 | Archivo | moises/portadaCaso2.png |
 | Tipo de recurso | Imagen promocional de la aplicación |
 | Procedencia | Web oficial de Moises AI |
-| Autoría | Moises AI (atribución provisional) |
+| Autoría | Moises AI |
 | Formato | PNG |
 | Derechos | Material gráfico de terceros |
 | Finalidad | Presentación del segundo caso de estudio |
@@ -157,7 +157,7 @@ Moises. (s. f.). [Imagen promocional de Moises AI]. https://moises.ai/
 | Archivo | moises/moisesAI.png |
 | Tipo de recurso | Imagen de la interfaz de la aplicación |
 | Procedencia | Web oficial de Moises AI |
-| Autoría | Moises AI (atribución provisional) |
+| Autoría | Moises AI |
 | Formato | PNG |
 | Derechos | Material gráfico de terceros |
 | Finalidad | Análisis de la hibridación de interfaces y técnicas musicales |
