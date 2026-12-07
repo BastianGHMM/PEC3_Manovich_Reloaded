@@ -82,7 +82,7 @@ Google. (2026). *Gemini* [Herramienta de inteligencia artificial generativa]. ht
 | Archivo | portadaCaso1.jpg |
 | Tipo de recurso | Imagen promocional del videojuego |
 | Procedencia | Eurogamer España |
-| Autoría original | Pendiente de verificar |
+| Autoría original | Half Mermaid |
 | Formato | JPEG |
 | Derechos | Material de terceros; condiciones de reproducción pendientes de verificar |
 | Finalidad | Presentación del primer caso de estudio |
@@ -105,7 +105,7 @@ Referencia provisional: autoría, fecha de publicación y crédito original pend
 | --- | --- |
 | Archivo | hud.jpg |
 | Tipo de recurso | Captura del videojuego |
-| Crédito de la imagen | Half Mermaid (según NME) |
+| Crédito de la imagen | Half Mermaid |
 | Procedencia | NME |
 | Fecha de publicación | 24 de enero de 2024 |
 | Formato | JPEG |
