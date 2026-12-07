@@ -76,7 +76,7 @@ He elegido este caso porque considero que va un paso más allá de los videojueg
 
 Al comenzar la partida, el jugador se familiariza con controles habituales de reproducción audiovisual: reproducir, detener, avanzar y retroceder por el metraje. Sin embargo, existe una funcionalidad que no encontramos habitualmente en un editor de vídeo: seleccionar un rostro u objeto dentro de la imagen para acceder a otro fragmento relacionado.
 
-En una entrevista anterior al lanzamiento, Barlow afirmaba que «Movies are about editing, and cuts, and montage» (King, 2021). <!-- Comprobar número de párrafo de la cita literal según APA 7. --> El cine, según explica, se caracteriza por la edición, los cortes y el montaje. Su intención era abandonar las búsquedas textuales de sus anteriores juegos y desarrollar una mecánica basada en las técnicas visuales del cine. Posteriormente, explicó que quería trasladar al jugador la capacidad expresiva del corte sin convertir el juego en un simulador convencional de edición (Gordon, 2022).
+En una entrevista anterior al lanzamiento, Barlow afirmaba que «Movies are about editing, and cuts, and montage» (King, 2021, párr. 2). El cine, según explica, se caracteriza por la edición, los cortes y el montaje. Su intención era abandonar las búsquedas textuales de sus anteriores juegos y desarrollar una mecánica basada en las técnicas visuales del cine. Posteriormente, explicó que quería trasladar al jugador la capacidad expresiva del corte sin convertir el juego en un simulador convencional de edición (Gordon, 2022).
 
 La interfaz prescinde de herramientas como la aplicación de filtros o la edición de audio, pero añade nuevas posibilidades de exploración del material. Su finalidad no es producir una película terminada, sino descubrir relaciones entre los fragmentos cinematográficos.
 
@@ -112,7 +112,7 @@ Esta libertad tiene límites: los fragmentos y las relaciones posibles han sido 
 
 *Moises AI*, lanzada inicialmente en 2019, es una aplicación que integra técnicas propias de la reproducción, la producción y el aprendizaje musical mediante inteligencia artificial. Su origen se encuentra en una necesidad de su cofundador, el baterista Geraldo Ramos, quien explica en una entrevista publicada por Apple (2025):
 
-> “My journey started because I wanted to remove the drum tracks from recorded songs so I could play along.”
+> “My journey started because I wanted to remove the drum tracks from recorded songs so I could play along” (Apple, 2025, sección «How did this all begin?», párr. 1).
 
 Mi andadura comenzó porque quería eliminar las pistas de batería de las canciones grabadas para poder tocar sobre ellas (traducción propia).
 
@@ -120,7 +120,7 @@ He elegido este caso porque comparto esa misma necesidad como baterista y porque
 
 ![Imagen de presentación de Moises AI](./img/portadaCaso2.png)
 
-*Figura 4. Presentación de Moises AI. Fuente: Moises (s. f.-c).*
+*Figura 4. Presentación de Moises AI. Fuente: Moises (s. f.-b).*
 
 ### Medios y técnicas musicales
 
@@ -128,7 +128,7 @@ A primera vista, Moises presenta una interfaz similar a la de un reproductor mus
 
 Mediante algoritmos de inteligencia artificial, el software separa una grabación en diferentes pistas instrumentales. Estas pistas son estimaciones de las fuentes sonoras, no necesariamente las pistas originales utilizadas durante la producción de la canción.
 
-Además, la aplicación incorpora técnicas de análisis y transcripción musical, como la detección de acordes, tonalidad, tempo y letras sincronizadas con la reproducción (Moises, s. f.-a).
+Además, la aplicación incorpora técnicas de análisis y transcripción musical, como la detección de acordes, tonalidad, tempo y letras sincronizadas con la reproducción (Moises, s. f.-c).
 
 En mi caso, también utilizo el seguimiento del progreso para establecer objetivos y contabilizar el tiempo dedicado a preparar las canciones.
 
@@ -136,7 +136,7 @@ Estas funcionalidades pueden utilizarse conjuntamente, adaptando una misma graba
 
 ![Interfaz de Moises AI con herramientas de reproducción y producción musical](./img/moisesAI.png)
 
-*Figura 4. Presentación de Moises AI. Fuente: Moises (s. f.-d).*
+*Figura 5. Interfaz de Moises AI. Integración de herramientas de reproducción, mezcla y práctica instrumental. Fuente: Moises (s. f.-a).*
 
 ### La grabación musical como medio manipulable
 
@@ -144,7 +144,7 @@ Manovich (2013, p. 201) sitúa la hibridación en el «encuentro de diversas té
 
 Podemos identificar una hibridación de interfaces, puesto que el reproductor adquiere propiedades de una mesa de mezclas, permitiendo al oyente intervenir sobre el contenido sonoro. A su vez, las técnicas de producción musical se trasladan a un entorno más accesible e inmediato, sin necesidad de disponer del proyecto multipista original ni dominar un programa profesional de edición.
 
-También encontramos una hibridación en las formas de representación y manipulación de los datos. Un ejemplo que utilizamos en mi grupo es la adaptación de la tonalidad de las canciones. Al modificarla, el software actualiza los acordes que aparecen sincronizados con la reproducción (Moises, s. f.-b). De esta manera, la transformación del sonido se relaciona directamente con su representación simbólica.
+También encontramos una hibridación en las formas de representación y manipulación de los datos. Un ejemplo que utilizamos en mi grupo es la adaptación de la tonalidad de las canciones. Al modificarla, el software actualiza los acordes que aparecen sincronizados con la reproducción (Moises, s. f.-d). De esta manera, la transformación del sonido se relaciona directamente con su representación simbólica.
 
 Considero que aquí se manifiesta la remezclabilidad profunda descrita por Manovich (2013), ya que no se combinan únicamente contenidos, sino técnicas de reproducción, producción y transcripción musical que trabajan conjuntamente.
 
@@ -196,18 +196,21 @@ Desde la perspectiva de Manovich (2013), la evolución del metamedio ordenador m
 
 - Duguay, M. (2026). Teaching popular music analysis with source separation. *Journal of Music Theory Pedagogy, 39*(1-2), 59–84. https://doi.org/10.15763/issn.2994-7073.2026.39.59-84
 
-- Moises. (s. f.-a). *Tu primera sesión en Moises: practica cualquier canción*. https://moises.ai/es/essentials/first-session-practice-tool/
+- Moises. (s. f.-c). *Tu primera sesión en Moises: cómo convertir cualquier canción en una herramienta para practicar*. https://moises.ai/es/essentials/first-session-practice-tool/
 
-- Moises. (s. f.-b). *Ve los acordes, tonalidad y la letra en tiempo real con Moises*. https://moises.ai/es/essentials/chords-keys-lyrics/
+- Moises. (s. f.-d). *Ve los acordes, tonalidad y la letra en tiempo real con Moises*. https://moises.ai/es/essentials/chords-keys-lyrics/
 
 ### Recursos gráficos
 
+- Easby, R. (2024, 24 de enero). ‘Immortality’ creator drops mysterious teasers for two new games. *NME*. https://www.nme.com/news/immortality-creator-drops-mysterious-teasers-for-two-new-games-3576227
+
+- Eurogamer España. (s. f.). *Sam Barlow confirma que habrá una versión para PS5 de Immortality*. https://www.eurogamer.es/sam-barlow-confirma-que-habra-una-version-para-ps5-de-immortality
+
 - Google. (2026). *Gemini* [Herramienta de inteligencia artificial generativa]. https://gemini.google.com/
 
-- Easby, R. (2024, 24 de enero). ‘Immortality’ creator drops mysterious teasers for two new games. *NME*. https://www.nme.com/news/immortality-creator-drops-mysterious-teasers-for-two-new-games-3576227
-- Eurogamer España. (s. f.). *Sam Barlow confirma que habrá una versión para PS5 de Immortality*. https://www.eurogamer.es/sam-barlow-confirma-que-habra-una-version-para-ps5-de-immortality
-- Moises. (s. f.-c). [Imagen promocional de Moises AI]. https://moises.ai/
-- Moises. (s. f.-d). [Imagen de la interfaz de Moises AI]. https://moises.ai/
+- Moises. (s. f.-a). [Imagen de la interfaz de Moises AI]. https://moises.ai/
+
+- Moises. (s. f.-b). [Imagen promocional de Moises AI]. https://moises.ai/
 
 La procedencia y el proceso de generación de las imágenes se documentan en el [registro de recursos gráficos](./img/README.md).
 
