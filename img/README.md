@@ -120,7 +120,7 @@ Easby, R. (2024, 24 de enero). ‘Immortality’ creator drops mysterious teaser
 
 ## Figura 4 — Portada de Moises AI
 
-![Portada de Moises AI](./moises/portadaCaso2.png)
+![Portada de Moises AI](./portadaCaso2.png)
 
 ### Ficha técnica
 
@@ -147,7 +147,7 @@ Moises. (s. f.). [Imagen promocional de Moises AI]. https://moises.ai/
 
 ## Figura 5 — Interfaz de Moises AI
 
-![Interfaz de Moises AI](./moises/moisesAI.png)
+![Interfaz de Moises AI](./moisesAI.png)
 
 ### Ficha técnica
 
