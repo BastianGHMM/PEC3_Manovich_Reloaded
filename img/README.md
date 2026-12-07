@@ -91,8 +91,6 @@ Google. (2026). *Gemini* [Herramienta de inteligencia artificial generativa]. ht
 
 [Eurogamer España — Sam Barlow confirma que habrá una versión para PS5 de Immortality](https://www.eurogamer.es/sam-barlow-confirma-que-habra-una-version-para-ps5-de-immortality).
 
-Referencia provisional: autoría, fecha de publicación y crédito original pendientes de verificar.
-
 ---
 
 ## Figura 3 — Interfaz de Immortality
