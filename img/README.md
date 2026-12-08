@@ -84,7 +84,7 @@ Google. (2026). *Gemini* [Herramienta de inteligencia artificial generativa]. ht
 | Procedencia | Eurogamer España |
 | Autoría original | Half Mermaid |
 | Formato | JPEG |
-| Derechos | Material de terceros; condiciones de reproducción pendientes de verificar |
+| Derechos | Material de terceros |
 | Finalidad | Presentación del primer caso de estudio |
 
 ### Fuente
