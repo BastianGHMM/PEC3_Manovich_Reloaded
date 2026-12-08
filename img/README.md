@@ -17,7 +17,7 @@ Este documento recoge la procedencia, autoría, condiciones de uso y procesos de
 | Tipo de recurso | Ilustración conceptual generada mediante IA |
 | Herramienta | Gemini |
 | Desarrollador | Google |
-| Modelo | Pendiente de identificar |
+| Modelo | Imagen 3 |
 | Fecha de generación | 4 de diciembre de 2026 |
 | Formato | JPEG |
 | Proporción | 16:9 |
