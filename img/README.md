@@ -107,7 +107,7 @@ Google. (2026). *Gemini* [Herramienta de inteligencia artificial generativa]. ht
 | Procedencia | NME |
 | Fecha de publicación | 24 de enero de 2024 |
 | Formato | JPEG |
-| Derechos | Material de terceros; condiciones de reproducción pendientes de verificar |
+| Derechos | Material de terceros |
 | Finalidad | Análisis de la interfaz híbrida del videojuego |
 
 
