@@ -220,7 +220,7 @@ La procedencia y el proceso de generación de las imágenes se documentan en el 
 
 ## Uso de inteligencia artificial
 
-Se ha utilizado ChatGPT como apoyo para la búsqueda de fuentes, estructuración del repositorio y organización y revisión de las aportaciones personales al ensayo. La portada general se ha generado mediante Gemini a partir de un prompt preparado con apoyo de ChatGPT.
+Se ha utilizado ChatGPT como apoyo para la búsqueda de fuentes, estructuración del repositorio, organización y revisión de las aportaciones personales al ensayo. La portada general se ha generado mediante Gemini a partir de un prompt preparado con apoyo de ChatGPT.
 
 
 [↑ Volver al índice](#índice-de-contenidos)
